@@ -1,0 +1,408 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+    background: url(background.jpg) center / cover;
+    background-attachment: fixed;
+}
+.logo {
+    font-size: 4vh;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.logo span {
+    color: red;
+    margin-left: 3vh;
+}
+nav {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+}
+.link {
+    display: flex;
+}
+.link-1 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    margin-right: 30px;
+    font-size: 2.5vh;
+    font-weight: 700
+    ;
+}
+.link-1 a:hover {
+    color: red;
+}
+.link-2 a {
+    text-decoration: none;
+    font-size: 2vh;
+    padding: 6px 12px;
+    text-transform: uppercase;
+    border-radius: 30px;
+}
+.btn-1 {
+    background-color: red;
+    color: white;
+    font-weight: 700;
+}
+.btn-1:hover {
+    background-color: white;
+    color: red;
+}
+.btn-2 {
+    background-color: white;
+    color: red;
+    margin-right: 30px;
+    font-weight: 700
+    ;
+    
+}
+.btn-2:hover {
+    color: white;
+    background-color: red;
+}
+
+
+
+
+.home {
+    padding: 80px;
+}
+.home h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.home-body {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 30px;
+    padding: 80px;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+.home img {
+    max-width: 400px;
+    height: 400px;
+    width: 800px;
+    border-radius: 50%;
+    border: 5px solid red;
+    margin-right: 100px;
+}
+.home-text {
+    margin-left: 5vh;
+    
+}
+.home h2 {
+    font-size: 4vh;
+    color: red;
+    text-transform: capitalize;
+}
+.home h3 {
+    font-size: 3vh;
+    color: white;
+    margin-top: 30px;
+}
+.home p {
+    font-size: 2vh;
+    color: white;
+    margin-top: 30px;
+}
+.my-social {
+    margin-top: 3vh;
+    padding: 20px;
+}
+.my-social a {
+    color: red;
+    background-color: white;
+    font-size: 3vh;
+    padding: 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.my-social a:hover {
+    color: white;
+    background-color: red;
+}
+
+
+
+
+
+
+
+
+.about {
+    padding: 80px;
+}
+.about h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.about-body {
+    text-align: center;
+    padding: 30px;
+    border-radius: 30px;
+}
+.about-body img {
+    height: 400px;
+    width: 350px;
+    border-radius: 30px;
+    border: 5px solid red;
+}
+.about-text {
+    margin-top: 3vh;
+    text-align: center;
+    background-color: rgb(0, 0, 0, 0.6);
+    padding: 80px;
+    border-radius: 30px;
+}
+.about-text h2 {
+    font-size: 4vh;
+    color: red;
+    text-transform: capitalize;
+    animation: hazel 2s ease-in-out infinite;
+    animation-delay: 2s;
+}
+@keyframes hazel {
+    0% {
+        transform: t
+        ranslateY(0);
+    }
+    50% {
+        transform: translateY(-22px);
+    }
+    0% {
+        transform: translateY(0);
+    }
+}
+.about-text p {
+    font-size: 2vh;
+    color: white;
+    text-transform: capitalize;
+}
+
+
+
+
+
+
+.skills{
+    padding: 80px;
+}
+.skills h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 5vh;
+}
+.skill-body{
+    padding: 50px;
+}
+.skill-body h2{
+color: red;
+text-align: center;
+text-transform: uppercase;
+font-size: 3vh;
+}
+table {
+    margin-top: 50px;
+    width: 100%;
+}
+table {
+border: 3px solid red;
+border-collapse: collapse;
+text-align: center;
+background-color: rgb(0, 0, 0, 0.6);
+}
+tr th{
+    border: 3px solid red;
+    color: white;
+    text-transform: uppercase;
+}
+th i{
+    color: red;
+    font-size: 4vh;
+}
+td{
+    border: 3px solid red;
+    color: white;
+    text-transform: uppercase;
+}
+
+
+
+
+.project {
+    padding: 80px;
+}
+.project h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.project-body {
+    padding: 30px;
+    border-radius: 30px;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+.activity {
+    display: flex;
+    justify-content: space-around;
+    padding: 100px;
+}
+.project-body h2 {
+    color: red;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 3vh;
+}
+.activity-1 {
+    background-color: white;
+    padding: 12px;
+}
+.activity-1:hover {
+    border: 3px solid red;
+}
+.activity img {
+    height: 200px;
+}
+.activity h3 {
+    color: red;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+
+
+
+
+
+.testi {
+    padding: 80px;
+}
+.testi h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.testi-body {
+    padding: 30px;
+    border-radius: 30px;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+.testi-body h2{
+    color: red;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 3vh;
+}
+.commentors {
+    margin-left: 25%;
+    margin-right: 25%;
+    
+}
+.people-1 {
+    display: flex;
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+.people-1:hover {
+    border: 3px solid red;
+}
+.people-1 img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.comments {
+    margin-left: 2vh;
+
+}
+.people-1 h3 {
+    text-transform: capitalize;
+    color: red;
+}
+.people-1 p {
+    color: black;
+    text-transform: capitalize;
+}
+
+
+.cta {
+    padding: 80px;
+}
+.cta h1 {
+    color: red;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.cta-body {
+    padding: 30px;
+    border-radius: 30px;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+.cta-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cta-body h2 {
+    color: white;
+    background-color: red;
+    max-width: 30%;
+    padding: 20px;
+    border-radius: 100px;
+}
+.cta-body p {
+    color: white;
+    font-size: 2vh;
+    margin-left: 20px;
+}
+.footer-1 {
+    display: flex;
+    align-items: center;
+}
+.footer-1 a {
+    color: red;
+    font-size: 4vh;
+}
+.logo-2 {
+    font-size: 5vh;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.logo-2 span {
+    color: red;
+    margin-left: 3vh;
+}
+
+.copy-right p {
+    background-color: rgb(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 8px;
+}
